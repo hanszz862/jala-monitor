@@ -1,0 +1,9 @@
+# File rahasia
+.streamlit/secrets.toml
+
+# Database lokal (agar tidak menumpuk di GitHub)
+jala_data.db
+
+# File cache Python
+__pycache__/
+*.pyc

@@ -1,0 +1,6 @@
+streamlit
+paho-mqtt
+groq
+pandas
+plotly
+streamlit-autorefresh
